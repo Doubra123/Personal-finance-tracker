@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #111;
+  color: #f5f5f5;
+  margin: 0;
+}
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+header {
+  padding: 20px;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+.badge {
+  background-color: #12351f;
+  color: #2ecc71;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+main {
+  padding: 0 20px;
+}
+.card {
+  background-color: #1c1c1c;
+  padding: 16px;
+  border-radius: 12px;
+}
+.card h2 {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin: 0 0 8px;
+}
+.card p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+form {
+  background-color: #1c1c1c;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  padding: 10px;
+  background-color: #111;
+  color: #f5f5f5;
+  border: 1px solid #333;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+button {
+  background-color: #2ecc71;
+  color: #111;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+legend {
+  padding: 0;
+  margin-bottom: 8px;
+}
+input:focus-visible,
+select:focus-visible,
+button:focus-visible {
+  outline: 2px solid #2ecc71;
+  outline-offset: 2px;
+}
+#transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #333;
+}
+.transaction-info,
+.transaction-amount {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.transaction-amount {
+  text-align: right;
+}
+.transaction-info span,
+.transaction-amount span {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+.expense {
+  color: #e74c3c;
+}
+.income {
+  color: #2ecc71;
+}
+#form-error {
+  color: #e74c3c;
+  margin: 0;
+}

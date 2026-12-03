@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FINANCE TRACKER</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-top">
+          <h1>My Finance Tracker</h1>
+          <span class="badge">Dashboard</span>
+        </div>
+        <p>Manage your income and expenses</p>
+      </header>
+
+      <main>
+        <section aria-label="Summary">
+          <div class="cards">
+            <article class="card">
+              <h2>Total Income</h2>
+              <p id="total-income">0</p>
+            </article>
+
+            <article class="card">
+              <h2>Total Expenses</h2>
+              <p id="total-expenses">0</p>
+            </article>
+
+            <article class="card">
+              <h2>Available Balance</h2>
+              <p id="available-balance">0</p>
+            </article>
+
+            <article class="card">
+              <h2>Transactions</h2>
+              <p id="transactions">0</p>
+            </article>
+          </div>
+        </section>
+        <section aria-label="Add a transaction">
+          <h2>Add a Transaction</h2>
+
+          <form id="transaction-form">
+            <label for="description">Description</label>
+            <input
+              type="text"
+              id="description"
+              placeholder="e.g. Bought groceries"
+            />
+            <label for="amount">Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount" />
+            <fieldset>
+              <legend>Transaction type</legend>
+
+              <input
+                type="radio"
+                id="type-income"
+                name="type"
+                value="income"
+                checked
+              />
+              <label for="type-income">Income</label>
+
+              <input
+                type="radio"
+                id="type-expense"
+                name="type"
+                value="expense"
+              />
+              <label for="type-expense">Expense</label>
+            </fieldset>
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="">Select category</option>
+              <option value="food">Food</option>
+              <option value="transportation">Transportation</option>
+              <option value="education">Education</option>
+              <option value="shopping">Shopping</option>
+              <option value="bills">Bills</option>
+              <option value="entertainment">Entertainment</option>
+              <option value="other">Other</option>
+            </select>
+            <label for="date">Date</label>
+            <input type="date" id="date" />
+            <p id="form-error" role="alert"></p>
+            <button type="submit">+ Add Transaction</button>
+          </form>
+        </section>
+        <section aria-label="Transaction History">
+          <h2>Transaction History</h2>
+          <ul id="transaction-list">
+              <div class="transaction-info">
+                <strong>Groceries</strong>
+                <span>Food · 26 Nov 2026</span>
+              </div>
+              <div class="transaction-amount">
+                <strong class="expense">-₦15,000</strong>
+                <span>Expense</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
